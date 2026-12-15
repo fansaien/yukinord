@@ -17,3 +17,16 @@ Get Helix version [here](https://github.com/yukina3230/yukinord_helix).
 Get Zed version [here](https://github.com/yukina3230/yukinord_zed).
 
 ![""](https://raw.githubusercontent.com/yukina3230/yukinord_zed/main/preview.png)
+
+## **Xcode**
+
+Download [`xcode/Yukinord.xccolortheme`](xcode/Yukinord.xccolortheme), then install it:
+
+```sh
+mkdir -p ~/Library/Developer/Xcode/UserData/FontAndColorThemes
+cp xcode/Yukinord.xccolortheme ~/Library/Developer/Xcode/UserData/FontAndColorThemes/
+```
+
+Restart Xcode and select **Yukinord** in **Settings → Themes**.
+
+To rebuild the theme after palette changes, run `python3 scripts/build-xcode-theme.py`. It uses the Default (Dark) theme of the Xcode selected by `xcode-select` as its base. You can also pass a base `.xccolortheme` path as an argument.
